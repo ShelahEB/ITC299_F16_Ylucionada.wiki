@@ -1,5 +1,4 @@
-# Ylucionada Custom Scents Client Staging Area
-     ITC 298 | SS | Ylucionada 2016
+# ITC 299 | F16 | Ylucionada : Client Staging Area
 
 **Client:** Jinky (info.ylucionada@gmail.com)
 
