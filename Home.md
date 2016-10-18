@@ -1,6 +1,6 @@
 # ITC 299 | F16 | Ylucionada : Client Staging Area
 
-**Client:** Jinky (info.ylucionada@gmail.com)
+**Client:** Jinky Ancheta (info.ylucionada@gmail.com)
 
 **WebSite:** (www.sdebdesigns.com/ylucionada/)
 
